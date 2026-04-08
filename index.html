@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Base Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="converter-container">
+        <h1>Base Converter</h1>
+        
+        <div class="input-section">   
+            <div class="base-selector" id="baseSelector">
+        <button type="button" class="base-btn active" data-base="10">DEC</button>
+        <button type="button" class="base-btn" data-base="2">BIN</button>
+        <button type="button" class="base-btn" data-base="8">OCT</button>
+        <button type="button" class="base-btn" data-base="16">HEX</button>
+    </div>
+    <input type="text" id="userInput" placeholder="Enter value..." autofocus>
+        </div>
+
+        <div class="results-section">
+            <div class="result-box">
+                <label>Decimal</label>
+                <input type="text" id="resDecimal" readonly>
+            </div>
+            <div class="result-box">
+                <label>Binary</label>
+                <input type="text" id="resBinary" readonly>
+            </div>
+            <div class="result-box">
+                <label>Octal</label>
+                <input type="text" id="resOctal" readonly>
+            </div>
+            <div class="result-box">
+                <label>Hexadecimal</label>
+                <input type="text" id="resHex" readonly>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
